@@ -1,3 +1,3 @@
 # Raj-demo
-This is my first repo
-Authore
+This is my first github repo .
+Author Raj kumar .
